@@ -1,5 +1,6 @@
 {
-  "version": 10,
+  "version": 11,
   "file": "legado.json",
-  "count": 33
+  "count": 150,
+  "sha256": "7299f88e17857dfedfbd2c809faf6193ad64ebaef928e500c74db49aa6044f1c"
 }
