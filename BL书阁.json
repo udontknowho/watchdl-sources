@@ -1,0 +1,57 @@
+[
+  {
+    "bookSourceName": "BL书阁",
+    "bookSourceUrl": "https://www.blshuge.com",
+    "bookSourceGroup": "耽美",
+    "bookSourceType": 0,
+    "bookSourceComment": "实测 2026-12-13 晚。站点改版后：发现页要兼容两套结构（排行榜 /paihang.php 用 #tabData_1 .topbooks li，分类页 /sort/{id}/{page}.html 用 #sitebox dl，每页 30 条）；详情页书名取第 2 个 h1，作者/分类/字数在 div.bookright 纯文本里正则提取，简介在 div.hm-scroll；目录 ul.chaw；正文 #TextContent。搜索仍是 POST /modules/article/search.php（searchkey+searchtype=articlename）。封面是懒加载属性 _src。",
+    "enabled": true,
+    "enabledExplore": true,
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36\"}",
+    "searchUrl": "/modules/article/search.php,{\"method\":\"POST\",\"body\":\"searchkey={{key}}&searchtype=articlename\"}",
+    "exploreUrl": "[{\"title\":\"排行榜\",\"url\":\"/paihang.php\"},{\"title\":\"耽美\",\"url\":\"/sort/5/{{page}}.html\"},{\"title\":\"都市\",\"url\":\"/sort/1/{{page}}.html\"},{\"title\":\"穿越\",\"url\":\"/sort/2/{{page}}.html\"},{\"title\":\"仙侠\",\"url\":\"/sort/3/{{page}}.html\"},{\"title\":\"灵异\",\"url\":\"/sort/4/{{page}}.html\"},{\"title\":\"百合\",\"url\":\"/sort/6/{{page}}.html\"},{\"title\":\"网游\",\"url\":\"/sort/7/{{page}}.html\"}]",
+    "ruleSearch": {
+      "bookList": "@css:dl#nr",
+      "name": "@css:dd h3 a@text",
+      "author": "",
+      "intro": "@css:dd.book_des@text",
+      "kind": "@css:dt span@text",
+      "lastChapter": "@css:dd.book_other:eq(1) a@text",
+      "bookUrl": "@css:dd h3 a@href",
+      "coverUrl": "@css:dt img@_src",
+      "wordCount": "@css:dd.book_other:eq(0) span:eq(2)@text"
+    },
+    "ruleExplore": {
+      "bookList": "@css:#tabData_1 .topbooks li, #sitebox dl",
+      "name": "@css:dl dd a@text || @css:a[href*=book]@text",
+      "author": "@css:dd.tit@text##^作者：",
+      "intro": "@css:dd.name@text || @css:dd.book_des@text",
+      "kind": "@css:dt span@text || @css:span.genre@text",
+      "lastChapter": "@css:span.hits@text",
+      "bookUrl": "@css:dl dd a@href || @css:a[href*=book]@href",
+      "coverUrl": "@css:dt img@_src"
+    },
+    "ruleBookInfo": {
+      "name": "@css:h1:eq(1)@text",
+      "author": "@css:div.bookright@text##[\\s\\S]*作者：\\s*(\\S+)[\\s\\S]*##$1",
+      "intro": "@css:div.hm-scroll@text",
+      "kind": "@css:div.bookright@text##[\\s\\S]*分类：\\s*(\\S+)[\\s\\S]*##$1",
+      "lastChapter": "",
+      "coverUrl": "@css:div.coverecom img[width=152]@src",
+      "tocUrl": "",
+      "wordCount": "@css:div.bookright@text##[\\s\\S]*字数：\\s*(\\d+)[\\s\\S]*##$1"
+    },
+    "ruleToc": {
+      "chapterList": "@css:ul.chaw li a",
+      "chapterName": "@text",
+      "chapterUrl": "@href",
+      "nextTocUrl": ""
+    },
+    "ruleContent": {
+      "content": "@css:#TextContent@text",
+      "nextContentUrl": "",
+      "replaceRegex": "##作者：.*##"
+    },
+    "bookUrlPattern": "https://www\\.blshuge\\.com/book/\\d+"
+  }
+]
