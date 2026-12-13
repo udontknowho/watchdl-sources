@@ -1,0 +1,58 @@
+[
+  {
+    "bookSourceName": "高雅小说网",
+    "bookSourceUrl": "https://www.gyxsw.org",
+    "bookSourceGroup": "耽美",
+    "bookSourceType": 0,
+    "bookSourceComment": "实测2026-12-13。BL/高H(有海棠完结、老当益壮等)，ptm模板。列表与搜索共用div.pt-novel；目录ul#chapterlist；正文.content有_1分页残留工具栏文字，已用正则清理。全库/玄幻翻页实测，其余同模板推断。",
+    "enabled": true,
+    "enabledExplore": true,
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36\"}",
+    "searchUrl": "/home/search?key={{key}}",
+    "exploreUrl": "[{\"title\":\"全库\",\"url\":\"/xiaoshuodaquan/page_{{page}}.html\"},{\"title\":\"玄幻\",\"url\":\"/xuanhuanpage_{{page}}.html\"},{\"title\":\"修真\",\"url\":\"/xiuzhenpage_{{page}}.html\"},{\"title\":\"都市\",\"url\":\"/dushipage_{{page}}.html\"},{\"title\":\"网游\",\"url\":\"/wangyoupage_{{page}}.html\"},{\"title\":\"女频\",\"url\":\"/nvpinpage_{{page}}.html\"}]",
+    "ruleSearch": {
+      "bookList": "@css:div.pt-novel",
+      "name": "@css:.pt-name a@text",
+      "author": "@css:.pt-author a:first-child@text",
+      "intro": "@css:.pt-desc@text",
+      "kind": "",
+      "lastChapter": "@css:.pt-desc a@text",
+      "bookUrl": "@css:.pt-name a@href",
+      "coverUrl": "",
+      "wordCount": ""
+    },
+    "ruleExplore": {
+      "bookList": "@css:div.pt-novel",
+      "name": "@css:.pt-name a@text",
+      "author": "@css:.pt-author a:first-child@text",
+      "intro": "@css:.pt-desc@text",
+      "kind": "@css:.pt-author a:nth-of-type(2)@text",
+      "lastChapter": "",
+      "bookUrl": "@css:.pt-name a@href",
+      "coverUrl": "",
+      "wordCount": ""
+    },
+    "ruleBookInfo": {
+      "name": "@css:h1@text",
+      "author": "@css:.pt-author a:first-child@text",
+      "intro": "",
+      "kind": "",
+      "lastChapter": "",
+      "coverUrl": "",
+      "tocUrl": "",
+      "wordCount": ""
+    },
+    "ruleToc": {
+      "chapterList": "@css:#chapterlist a",
+      "chapterName": "@text",
+      "chapterUrl": "@href",
+      "nextTocUrl": ""
+    },
+    "ruleContent": {
+      "content": "@css:.content@text",
+      "nextContentUrl": "",
+      "replaceRegex": "##^(第\\d+章\\(\\d+/\\d+\\)|加入书架|查看目录|查看书架|护眼模式|夜间模式)$##"
+    },
+    "bookUrlPattern": "https://www\\.gyxsw\\.org/info/\\d+"
+  }
+]
