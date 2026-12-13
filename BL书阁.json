@@ -23,12 +23,12 @@
     },
     "ruleExplore": {
       "bookList": "@css:#tabData_1 .topbooks li, #sitebox dl",
-      "name": "@css:dl dd a@text || @css:a[href*=book]@text",
+      "name": "@css:dl dd a@text || a[href*=book]@text",
       "author": "@css:dd.tit@text##^作者：",
-      "intro": "@css:dd.name@text || @css:dd.book_des@text",
-      "kind": "@css:dt span@text || @css:span.genre@text",
+      "intro": "@css:dd.name@text || dd.book_des@text",
+      "kind": "@css:dt span@text || span.genre@text",
       "lastChapter": "@css:span.hits@text",
-      "bookUrl": "@css:dl dd a@href || @css:a[href*=book]@href",
+      "bookUrl": "@css:dl dd a@href || a[href*=book]@href",
       "coverUrl": "@css:dt img@_src"
     },
     "ruleBookInfo": {
