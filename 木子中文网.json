@@ -1,0 +1,60 @@
+[
+  {
+    "bookSourceName": "木子中文网",
+    "bookSourceUrl": "https://www.muzizw.cc",
+    "bookSourceGroup": "耽美",
+    "bookSourceType": 0,
+    "bookSourceComment": "实测 2026-12-13。发现 /list/{分类}/{页}.html，容器 ul.sort_list li。搜索 POST /search.html 参数 s。bookUrl 直接改写成目录页 /book/{id}/1.html（该页同时含封面、作者、分类、简介、完整章节），详情与目录同页。正文 div#txt。",
+    "enabled": true,
+    "enabledExplore": true,
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36\"}",
+    "searchUrl": "/search.html,{\"method\":\"POST\",\"body\":\"s={{key}}\"}",
+    "exploreUrl": "[{\"title\":\"言情小说\",\"url\":\"/list/8/{{page}}.html\"},{\"title\":\"都市小说\",\"url\":\"/list/3/{{page}}.html\"},{\"title\":\"重生穿越\",\"url\":\"/list/2/{{page}}.html\"},{\"title\":\"其他小说\",\"url\":\"/list/9/{{page}}.html\"}]",
+    "ruleSearch": {
+      "bookList": "@css:ul.sort_list li",
+      "name": "@css:.s2 a@text",
+      "author": "@css:.s5@text",
+      "bookUrl": "@css:.s2 a@href##(/book/\\d+)\\.html##$1/1.html",
+      "intro": "",
+      "kind": "@css:.s1@text",
+      "lastChapter": "",
+      "coverUrl": "",
+      "tocUrl": "",
+      "wordCount": ""
+    },
+    "ruleExplore": {
+      "bookList": "@css:ul.sort_list li",
+      "name": "@css:.s2 a@text",
+      "author": "@css:.s4@text",
+      "bookUrl": "@css:.s2 a@href##(/book/\\d+)\\.html##$1/1.html",
+      "intro": "",
+      "kind": "@css:.s1@text",
+      "lastChapter": "",
+      "coverUrl": "",
+      "tocUrl": "",
+      "wordCount": ""
+    },
+    "ruleBookInfo": {
+      "name": "@css:.bookname@text",
+      "author": "@css:span.author@text##\\s*著$",
+      "intro": "@css:meta[name=description]@content",
+      "kind": "@css:p.tag span.blue@text",
+      "lastChapter": "@css:p.update a@text",
+      "coverUrl": "@css:meta[property=og:image]@content",
+      "tocUrl": "",
+      "wordCount": ""
+    },
+    "ruleToc": {
+      "chapterList": "@css:ul.chapter-list li",
+      "chapterName": "@css:a@text",
+      "chapterUrl": "@css:a@href",
+      "nextTocUrl": ""
+    },
+    "ruleContent": {
+      "content": "@css:div#txt@html",
+      "nextContentUrl": "",
+      "replaceRegex": "##(一秒记住新域名|请勿开启浏览器阅读模式).*##"
+    },
+    "bookUrlPattern": ""
+  }
+]
