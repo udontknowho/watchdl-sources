@@ -1,0 +1,58 @@
+[
+  {
+    "bookSourceName": "海棠书屋(移动版)",
+    "bookSourceUrl": "https://m.tjaog.com",
+    "bookSourceGroup": "耽美",
+    "bookSourceType": 0,
+    "bookSourceComment": "实测2026-12-13。海棠书屋移动版，BL/高H。分类无翻页，各类目为固定书单(36本)；列表分两块须逗号多选；目录与正文均分页(正文_2/_3)。搜索需图形验证码，不可用。",
+    "enabled": true,
+    "enabledExplore": true,
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36\"}",
+    "searchUrl": "/sdfgsdyugfsdugf.html?ie=gbk&s=5256649918672294880&q={{key}}",
+    "exploreUrl": "[{\"title\":\"综合其他\",\"url\":\"/zonghe/\"},{\"title\":\"都市\",\"url\":\"/dushi/\"},{\"title\":\"玄幻\",\"url\":\"/xuanhuan/\"},{\"title\":\"耽美\",\"url\":\"/danmei/\"},{\"title\":\"网游\",\"url\":\"/wangyou/\"},{\"title\":\"科幻\",\"url\":\"/kehuan/\"},{\"title\":\"仙侠\",\"url\":\"/xianxia/\"},{\"title\":\"历史\",\"url\":\"/lishi/\"},{\"title\":\"其他\",\"url\":\"/qita/\"},{\"title\":\"全本\",\"url\":\"/quanben/\"}]",
+    "ruleSearch": {
+      "bookList": "@css:div.item, ul.lis li",
+      "name": "@css:dt > a, span.ss a@text",
+      "author": "@css:dt span a, span.s3 a@text",
+      "intro": "@css:dd@text",
+      "kind": "",
+      "lastChapter": "",
+      "bookUrl": "@css:dt > a, span.ss a@href",
+      "coverUrl": "@css:.image img@src",
+      "wordCount": ""
+    },
+    "ruleExplore": {
+      "bookList": "@css:div.item, ul.lis li",
+      "name": "@css:dt > a, span.ss a@text",
+      "author": "@css:dt span a, span.s3 a@text",
+      "intro": "@css:dd@text",
+      "kind": "",
+      "lastChapter": "",
+      "bookUrl": "@css:dt > a, span.ss a@href",
+      "coverUrl": "@css:.image img@src",
+      "wordCount": ""
+    },
+    "ruleBookInfo": {
+      "name": "@css:dt.name@text",
+      "author": "@css:dd.dd_box a[href^='/author/']@text",
+      "intro": "@css:div.book_about dd@text",
+      "kind": "@css:dd.dd_box@text##[\\s\\S]*分类：\\s*(\\S+)[\\s\\S]*##$1",
+      "lastChapter": "@css:dd a[href*='/book/']@text",
+      "coverUrl": "@css:.cover img@src",
+      "tocUrl": "",
+      "wordCount": "@css:dd.dd_box@text##[\\s\\S]*字数：\\s*(\\d+)[\\s\\S]*##$1"
+    },
+    "ruleToc": {
+      "chapterList": "@css:div.book_last dd a",
+      "chapterName": "@text",
+      "chapterUrl": "@href",
+      "nextTocUrl": "@css:div.listpage span.right a@href"
+    },
+    "ruleContent": {
+      "content": "@css:#chaptercontent@text",
+      "nextContentUrl": "@css:#pb_next@href",
+      "replaceRegex": "##\\s*\\(\\d+/\\d+页\\)##"
+    },
+    "bookUrlPattern": "https://m\\.tjaog\\.com/book/[0-9a-z]+"
+  }
+]
