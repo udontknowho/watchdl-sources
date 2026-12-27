@@ -1,6 +1,1 @@
-{
-  "version": 11,
-  "file": "legado.json",
-  "count": 150,
-  "sha256": "7299f88e17857dfedfbd2c809faf6193ad64ebaef928e500c74db49aa6044f1c"
-}
+{"version":12,"file":"legado.json","count":157,"sha256":"1c1a1c3d9d0c1fae286fffe8c144a62635b4eb632687357d1c157e8894cbd76d","modules":{"通用":{"file":"modules/generic.json","count":155,"sha256":"85a984c29cb36d8e9b982c90f608eb6c0f824c8d66a2d8c960b156d6a8d07bee"},"番茄":{"file":"modules/fanqie.json","count":2,"sha256":"1bf49e3919b6afb419601620d2abc9513f628d576c2f415b83c16c62f90fb492"},"Zlib":{"file":"modules/zlib.json","count":0,"sha256":"37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"}}}
