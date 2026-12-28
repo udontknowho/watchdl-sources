@@ -13,7 +13,7 @@
     "enabledCookieJar": true,
     "enabledExplore": true,
     "exploreScreen": "",
-    "exploreUrl": "[{\"title\": \"BL\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=BL\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"耽美\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=%E8%80%BD%E7%BE%8E\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"ABO\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=ABO\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"校园\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=%E6%A0%A1%E5%9B%AD\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"总裁\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=%E6%80%BB%E8%A3%81\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"韩漫\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=%E9%9F%A9%E6%BC%AB\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}]",
+    "exploreUrl": "[{\"title\":\"热门榜\",\"url\":\"https://www.szfwp.com/custom/hot\"},{\"title\":\"最新更新\",\"url\":\"https://www.szfwp.com/custom/update\"},{\"title\":\"日榜\",\"url\":\"https://www.szfwp.com/custom/day\"},{\"title\":\"周榜\",\"url\":\"https://www.szfwp.com/custom/week\"}]",
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36\",\"Referer\":\"https://www.szfwp.com/\"}",
     "lastUpdateTime": "1798375200000",
     "loginCheckJs": "",
@@ -42,14 +42,14 @@
       "webJs": ""
     },
     "ruleExplore": {
-      "bookList": "dl",
-      "bookUrl": "dd h3 a@href",
-      "name": "dd h3 a@text",
-      "coverUrl": "dt img@src",
-      "author": "dd h3 a@text",
-      "kind": "dd.book_other.0@text",
-      "intro": "dd.book_des@text##简介[:：]",
-      "lastChapter": "",
+      "author": "li.zuozhe@text##作者[:：]",
+      "bookList": ".cy_list_mh ul",
+      "bookUrl": "li.title a@href",
+      "coverUrl": "a.pic img@src",
+      "intro": "li.info@text##简介[:：]",
+      "kind": "li.biaoqian a@text",
+      "lastChapter": "li.biaoqian a@text",
+      "name": "li.title a@text",
       "wordCount": ""
     },
     "ruleSearch": {

@@ -1,1 +1,79 @@
-[{"bookSourceComment":"腐漫画网 BL/耽美漫画源。列表、搜索、详情直接解析 HTML；章节图片列表在页面 qTcms_S_m_murl_e 中，Base64 解码后按 $qingtiandy$ 分隔。图床 i.hamreus.com 在部分网络可能超时。","bookSourceGroup":"漫画,BL,18+","bookSourceName":"腐漫画网","bookSourceType":2,"bookSourceUrl":"https://www.fumanhua.net","bookUrlPattern":"","concurrentRate":"","coverDecodeJs":"","customOrder":5,"enabled":true,"enabledCookieJar":true,"enabledExplore":true,"exploreScreen":"","exploreUrl":"[{\"title\":\"BL耽美\",\"url\":\"https://www.fumanhua.net/list/danmei/\"},{\"title\":\"今日更新\",\"url\":\"https://www.fumanhua.net/update/\"},{\"title\":\"阅读排行\",\"url\":\"https://www.fumanhua.net/rank/\"},{\"title\":\"完结\",\"url\":\"https://www.fumanhua.net/list/wanjie/\"},{\"title\":\"连载\",\"url\":\"https://www.fumanhua.net/list/lianzai/\"}]","header":"{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36\",\"Referer\":\"https://www.fumanhua.net/\"}","lastUpdateTime":"1798375200000","loginCheckJs":"","loginUi":"","loginUrl":"https://www.fumanhua.net","respondTime":0,"ruleBookInfo":{"author":"meta[property=\"og:novel:author\"]@content","canReName":"","coverUrl":"meta[property=\"og:image\"]@content","init":"","intro":"meta[property=\"og:description\"]@content","kind":"meta[property=\"og:novel:category\"]@content","lastChapter":"meta[property=\"og:novel:latest_chapter_name\"]@content","name":"meta[property=\"og:title\"]@content","tocUrl":"","wordCount":""},"ruleContent":{"content":"@js:\nvar html = String(src);\nvar m = html.match(/qTcms_S_m_murl_e=\"([^\"]+)\"/);\nif (!m) m = html.match(/\"chapter_images2\":\"([^\"]+)\"/);\nvar out = '';\nif (m) {\n    var s = java.base64Decode(m[1]);\n    var arr = s.split('$qingtiandy$');\n    for (var i = 0; i < arr.length; i++) {\n        var u = String(arr[i]).trim();\n        if (!u) continue;\n        if (u.indexOf('//') === 0) u = 'https:' + u;\n        out += '<img src=\"' + u + '\">\\n';\n    }\n}\nout;","imageDecode":"","imageStyle":"","nextContentUrl":"","replaceRegex":"","sourceRegex":"","webJs":""},"ruleExplore":{"author":".book_author@text##作者[:：]\\s*","bookList":".media","bookUrl":".ph11 a@href","coverUrl":"img@src","intro":".ph12@text","kind":"","lastChapter":"","name":".ph11 a@text","wordCount":""},"ruleSearch":{"author":".book_author@text##作者[:：]\\s*","bookList":".media","bookUrl":".book-title a@href","coverUrl":"img@src","intro":"","kind":"","lastChapter":"","name":".book-title a@text","wordCount":""},"ruleToc":{"chapterList":".list-charts a","chapterName":"text","chapterUrl":"@href","isVip":"","isVolume":"","nextTocUrl":"","updateTime":""},"searchUrl":"/statics/search.aspx?key={{key}}","variableComment":"","weight":0}]
+[
+  {
+    "bookSourceComment": "腐漫画网 BL/耽美漫画源。列表、搜索、详情直接解析 HTML；章节图片列表在页面 qTcms_S_m_murl_e 中，Base64 解码后按 $qingtiandy$ 分隔。图床 i.hamreus.com 在部分网络可能超时。",
+    "bookSourceGroup": "漫画,BL,18+",
+    "bookSourceName": "腐漫画网",
+    "bookSourceType": 2,
+    "bookSourceUrl": "https://www.fumanhua.net",
+    "bookUrlPattern": "",
+    "concurrentRate": "",
+    "coverDecodeJs": "",
+    "customOrder": 5,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "exploreScreen": "",
+    "exploreUrl": "[{\"title\": \"BL耽美\", \"url\": \"<js>var p=page;var b='https://www.fumanhua.net/list/danmei/';p>1?b+p+'.html':b</js>\"}, {\"title\": \"今日更新\", \"url\": \"<js>var p=page;var b='https://www.fumanhua.net/update/';p>1?b+p+'.html':b</js>\"}, {\"title\": \"阅读排行\", \"url\": \"<js>var p=page;var b='https://www.fumanhua.net/rank/';p>1?b+p+'.html':b</js>\"}, {\"title\": \"完结\", \"url\": \"<js>var p=page;var b='https://www.fumanhua.net/list/wanjie/';p>1?b+p+'.html':b</js>\"}, {\"title\": \"连载\", \"url\": \"<js>var p=page;var b='https://www.fumanhua.net/list/lianzai/';p>1?b+p+'.html':b</js>\"}]",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36\",\"Referer\":\"https://www.fumanhua.net/\"}",
+    "lastUpdateTime": "1798375200000",
+    "loginCheckJs": "",
+    "loginUi": "",
+    "loginUrl": "https://www.fumanhua.net",
+    "respondTime": 0,
+    "ruleBookInfo": {
+      "author": "meta[property=\"og:novel:author\"]@content",
+      "canReName": "",
+      "coverUrl": "meta[property=\"og:image\"]@content",
+      "init": "",
+      "intro": "meta[property=\"og:description\"]@content",
+      "kind": "meta[property=\"og:novel:category\"]@content",
+      "lastChapter": "meta[property=\"og:novel:latest_chapter_name\"]@content",
+      "name": "meta[property=\"og:title\"]@content",
+      "tocUrl": "",
+      "wordCount": ""
+    },
+    "ruleContent": {
+      "content": "@js:\nvar html = String(src);\nvar m = html.match(/qTcms_S_m_murl_e=\"([^\"]+)\"/);\nif (!m) m = html.match(/\"chapter_images2\":\"([^\"]+)\"/);\nvar out = '';\nif (m) {\n    var s = java.base64Decode(m[1]);\n    var arr = s.split('$qingtiandy$');\n    for (var i = 0; i < arr.length; i++) {\n        var u = String(arr[i]).trim();\n        if (!u) continue;\n        if (u.indexOf('//') === 0) u = 'https:' + u;\n        out += '<img src=\"' + u + '\">\\n';\n    }\n}\nout;",
+      "imageDecode": "",
+      "imageStyle": "",
+      "nextContentUrl": "",
+      "replaceRegex": "",
+      "sourceRegex": "",
+      "webJs": ""
+    },
+    "ruleExplore": {
+      "author": ".book_author@text##作者[:：]\\s*",
+      "bookList": ".media",
+      "bookUrl": ".ph11 a@href",
+      "coverUrl": "img@src",
+      "intro": ".ph12@text",
+      "kind": "",
+      "lastChapter": "",
+      "name": ".ph11 a@text",
+      "wordCount": ""
+    },
+    "ruleSearch": {
+      "author": ".book_author@text##作者[:：]\\s*",
+      "bookList": ".media",
+      "bookUrl": ".book-title a@href",
+      "coverUrl": "img@src",
+      "intro": "",
+      "kind": "",
+      "lastChapter": "",
+      "name": ".book-title a@text",
+      "wordCount": ""
+    },
+    "ruleToc": {
+      "chapterList": ".list-charts a",
+      "chapterName": "text",
+      "chapterUrl": "@href",
+      "isVip": "",
+      "isVolume": "",
+      "nextTocUrl": "",
+      "updateTime": ""
+    },
+    "searchUrl": "/statics/search.aspx?key={{key}}",
+    "variableComment": "",
+    "weight": 0
+  }
+]
