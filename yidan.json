@@ -1,1 +1,79 @@
-[{"bookSourceComment":"一耽女孩 BL 漫画源。列表/搜索/详情/目录直接解析；目录来自 /index.php/api/comic/chapter?mid=。注意：站点多数章节需要 VIP 或付费，锁定章节无法读取；本源只做接口适配。","bookSourceGroup":"漫画,BL,18+","bookSourceName":"一耽女孩","bookSourceType":2,"bookSourceUrl":"https://www.szfwp.com","bookUrlPattern":"","concurrentRate":"","coverDecodeJs":"","customOrder":4,"enabled":true,"enabledCookieJar":true,"enabledExplore":true,"exploreScreen":"","exploreUrl":"[{\"title\":\"热门榜\",\"url\":\"https://www.szfwp.com/custom/hot\"},{\"title\":\"最新更新\",\"url\":\"https://www.szfwp.com/custom/update\"},{\"title\":\"日榜\",\"url\":\"https://www.szfwp.com/custom/day\"},{\"title\":\"周榜\",\"url\":\"https://www.szfwp.com/custom/week\"}]","header":"{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36\",\"Referer\":\"https://www.szfwp.com/\"}","lastUpdateTime":"1798375200000","loginCheckJs":"","loginUi":"","loginUrl":"https://www.szfwp.com","respondTime":0,"ruleBookInfo":{"author":".cy_xinxi span:contains(作者)@text##作者[:：]","canReName":"","coverUrl":".cy_info_cover img@src","init":"","intro":"#comic-description@text","kind":".cy_xinxi span:contains(状态)@text##状态[:：]","lastChapter":".cy_title p@text","name":".cy_title h1@text","tocUrl":"@js:\nvar s = String(baseUrl || '');\nvar m = s.match(/manhwa_(\\d+)/);\nif (!m) {\n    try { m = String(book && book.bookUrl || '').match(/manhwa_(\\d+)/); } catch (e) {}\n}\nm ? 'https://www.szfwp.com/index.php/api/comic/chapter?mid=' + m[1] : '';","wordCount":""},"ruleContent":{"content":"@js:\nvar doc = org.jsoup.Jsoup.parse(src);\nvar imgs = doc.select('.acgn-reader-chapter__item img');\nvar out = '';\nfor (var i = 0; i < imgs.size(); i++) {\n    var img = imgs.get(i);\n    var u = img.attr('data-src') || img.attr('src');\n    if (!u || u.indexOf('space.gif') >= 0) continue;\n    if (u.indexOf('//') === 0) u = 'https:' + u;\n    else if (u.indexOf('/') === 0) u = 'https://www.szfwp.com' + u;\n    out += '<img src=\"' + u + '\">\\n';\n}\nout;","imageDecode":"","imageStyle":"","nextContentUrl":"","replaceRegex":"","sourceRegex":"","webJs":""},"ruleExplore":{"author":"li.zuozhe@text##作者[:：]","bookList":".cy_list_mh ul","bookUrl":"li.title a@href","coverUrl":"a.pic img@src","intro":"li.info@text##简介[:：]","kind":"li.biaoqian a@text","lastChapter":"li.biaoqian a@text","name":"li.title a@text","wordCount":""},"ruleSearch":{"author":"dd.book_other.0@text","bookList":"dl","bookUrl":"dd h3 a@href","coverUrl":"dt img@src","intro":"dd.book_des@text##简介[:：]","kind":"dd.book_other.0@text","lastChapter":"dd.book_other.1 a@text","name":"dd h3 a@text","wordCount":""},"ruleToc":{"chapterList":"$.data[*]","chapterName":"$.name","chapterUrl":"$.link","isVip":"$.vip","isVolume":"","nextTocUrl":"","updateTime":""},"searchUrl":"/index.php/search,{\"method\":\"POST\",\"body\":\"key={{key}}\",\"charset\":\"utf-8\"}","variableComment":"","weight":0}]
+[
+  {
+    "bookSourceComment": "一耽女孩 BL 漫画源。列表/搜索/详情/目录直接解析；目录来自 /index.php/api/comic/chapter?mid=。注意：站点多数章节需要 VIP 或付费，锁定章节无法读取；本源只做接口适配。",
+    "bookSourceGroup": "漫画,BL,18+",
+    "bookSourceName": "一耽女孩",
+    "bookSourceType": 2,
+    "bookSourceUrl": "https://www.szfwp.com",
+    "bookUrlPattern": "",
+    "concurrentRate": "",
+    "coverDecodeJs": "",
+    "customOrder": 4,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "exploreScreen": "",
+    "exploreUrl": "[{\"title\": \"BL\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=BL\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"耽美\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=%E8%80%BD%E7%BE%8E\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"ABO\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=ABO\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"校园\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=%E6%A0%A1%E5%9B%AD\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"总裁\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=%E6%80%BB%E8%A3%81\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}, {\"title\": \"韩漫\", \"url\": \"/index.php/search,{\\\"method\\\":\\\"POST\\\",\\\"body\\\":\\\"key=%E9%9F%A9%E6%BC%AB\\\",\\\"charset\\\":\\\"utf-8\\\"}\"}]",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36\",\"Referer\":\"https://www.szfwp.com/\"}",
+    "lastUpdateTime": "1798375200000",
+    "loginCheckJs": "",
+    "loginUi": "",
+    "loginUrl": "https://www.szfwp.com",
+    "respondTime": 0,
+    "ruleBookInfo": {
+      "author": ".cy_xinxi span:contains(作者)@text##作者[:：]",
+      "canReName": "",
+      "coverUrl": ".cy_info_cover img@src",
+      "init": "",
+      "intro": "#comic-description@text",
+      "kind": ".cy_xinxi span:contains(状态)@text##状态[:：]",
+      "lastChapter": ".cy_title p@text",
+      "name": ".cy_title h1@text",
+      "tocUrl": "@js:\nvar s = String(baseUrl || '');\nvar m = s.match(/manhwa_(\\d+)/);\nif (!m) {\n    try { m = String(book && book.bookUrl || '').match(/manhwa_(\\d+)/); } catch (e) {}\n}\nm ? 'https://www.szfwp.com/index.php/api/comic/chapter?mid=' + m[1] : '';",
+      "wordCount": ""
+    },
+    "ruleContent": {
+      "content": "@js:\nvar doc = org.jsoup.Jsoup.parse(src);\nvar imgs = doc.select('.acgn-reader-chapter__item img');\nvar out = '';\nfor (var i = 0; i < imgs.size(); i++) {\n    var img = imgs.get(i);\n    var u = img.attr('data-src') || img.attr('src');\n    if (!u || u.indexOf('space.gif') >= 0) continue;\n    if (u.indexOf('//') === 0) u = 'https:' + u;\n    else if (u.indexOf('/') === 0) u = 'https://www.szfwp.com' + u;\n    out += '<img src=\"' + u + '\">\\n';\n}\nout;",
+      "imageDecode": "",
+      "imageStyle": "",
+      "nextContentUrl": "",
+      "replaceRegex": "",
+      "sourceRegex": "",
+      "webJs": ""
+    },
+    "ruleExplore": {
+      "bookList": "dl",
+      "bookUrl": "dd h3 a@href",
+      "name": "dd h3 a@text",
+      "coverUrl": "dt img@src",
+      "author": "dd h3 a@text",
+      "kind": "dd.book_other.0@text",
+      "intro": "dd.book_des@text##简介[:：]",
+      "lastChapter": "",
+      "wordCount": ""
+    },
+    "ruleSearch": {
+      "author": "dd.book_other.0@text",
+      "bookList": "dl",
+      "bookUrl": "dd h3 a@href",
+      "coverUrl": "dt img@src",
+      "intro": "dd.book_des@text##简介[:：]",
+      "kind": "dd.book_other.0@text",
+      "lastChapter": "dd.book_other.1 a@text",
+      "name": "dd h3 a@text",
+      "wordCount": ""
+    },
+    "ruleToc": {
+      "chapterList": "$.data[*]",
+      "chapterName": "$.name",
+      "chapterUrl": "$.link",
+      "isVip": "$.vip",
+      "isVolume": "",
+      "nextTocUrl": "",
+      "updateTime": ""
+    },
+    "searchUrl": "/index.php/search,{\"method\":\"POST\",\"body\":\"key={{key}}\",\"charset\":\"utf-8\"}",
+    "variableComment": "",
+    "weight": 0
+  }
+]
