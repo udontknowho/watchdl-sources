@@ -1,11 +1,4 @@
-[
-  {
-    "name": "古风漫画",
-    "fileName": "venera/GfmhApp.js",
-    "key": "GfmhApp",
-    "version": "1.3.0"
-  },
-  {
+[  {
     "name": "Komiic",
     "fileName": "venera/Komiic.js",
     "key": "Komiic",
@@ -82,12 +75,6 @@
     "fileName": "venera/guazimanhua.js",
     "key": "guazimanhua",
     "version": "1.0.4"
-  },
-  {
-    "name": "嗨皮漫画",
-    "fileName": "venera/happy.js",
-    "key": "happy",
-    "version": "1.0.0"
   },
   {
     "name": "H-Comic",
@@ -256,12 +243,6 @@
     "fileName": "venera/sfacg_manhua.js",
     "key": "sfacg_manhua",
     "version": "1.0.0"
-  },
-  {
-    "name": "六漫画",
-    "fileName": "venera/sixmh.js",
-    "key": "sixmh",
-    "version": "1.0.1"
   },
   {
     "name": "LINE WEBTOON",
