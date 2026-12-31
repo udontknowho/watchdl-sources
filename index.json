@@ -1,0 +1,308 @@
+[
+  {
+    "name": "古风漫画",
+    "fileName": "venera/GfmhApp.js",
+    "key": "GfmhApp",
+    "version": "1.3.0"
+  },
+  {
+    "name": "Komiic",
+    "fileName": "venera/Komiic.js",
+    "key": "Komiic",
+    "version": "1.0.8"
+  },
+  {
+    "name": "漫画柜",
+    "fileName": "venera/ManHuaGui.js",
+    "key": "ManHuaGui",
+    "version": "1.2.1"
+  },
+  {
+    "name": "嗶哩漫畫",
+    "fileName": "venera/bilimanga.js",
+    "key": "bilimanga",
+    "version": "1.3.1"
+  },
+  {
+    "name": "CCC追漫台",
+    "fileName": "venera/ccc.js",
+    "key": "ccc",
+    "version": "1.0.1"
+  },
+  {
+    "name": "comick",
+    "fileName": "venera/comick.js",
+    "key": "comick",
+    "version": "1.2.0"
+  },
+  {
+    "name": "拷贝漫画",
+    "fileName": "venera/copy_manga.js",
+    "key": "copy_manga",
+    "version": "1.7.2"
+  },
+  {
+    "name": "拷贝漫画(多账号)",
+    "fileName": "venera/copy_manga_multi_accounts.js",
+    "key": "copy_manga_multi_accounts",
+    "version": "1.4.1"
+  },
+  {
+    "name": "CxC",
+    "fileName": "venera/cxc.js",
+    "key": "cxc",
+    "version": "1.0.3"
+  },
+  {
+    "name": "动漫屋",
+    "fileName": "venera/dm5.js",
+    "key": "dm5",
+    "version": "7.0.3"
+  },
+  {
+    "name": "动漫啦",
+    "fileName": "venera/dongman_la.js",
+    "key": "dongman_la",
+    "version": "1.0.5"
+  },
+  {
+    "name": "E-Hentai / ExHentai",
+    "fileName": "venera/ehentai.js",
+    "key": "ehentai",
+    "version": "1.2.0"
+  },
+  {
+    "name": "GoDa漫画",
+    "fileName": "venera/goda.js",
+    "key": "goda",
+    "version": "1.2.1"
+  },
+  {
+    "name": "瓜子漫画",
+    "fileName": "venera/guazimanhua.js",
+    "key": "guazimanhua",
+    "version": "1.0.4"
+  },
+  {
+    "name": "嗨皮漫画",
+    "fileName": "venera/happy.js",
+    "key": "happy",
+    "version": "1.0.0"
+  },
+  {
+    "name": "H-Comic",
+    "fileName": "venera/hcomic.js",
+    "key": "hcomic",
+    "version": "1.0.0"
+  },
+  {
+    "name": "嬉皮漫畫",
+    "fileName": "venera/hipmh.js",
+    "key": "hipmh",
+    "version": "1.0.1"
+  },
+  {
+    "name": "hitomi.la",
+    "fileName": "venera/hitomi.js",
+    "key": "hitomi",
+    "version": "1.1.2"
+  },
+  {
+    "name": "热辣漫画",
+    "fileName": "venera/hot_manga.js",
+    "key": "hot_manga",
+    "version": "1.0.0"
+  },
+  {
+    "name": "爱看漫",
+    "fileName": "venera/ikmmh_v2.js",
+    "key": "ikmmh_v2",
+    "version": "3.0.1"
+  },
+  {
+    "name": "jcomic.net",
+    "fileName": "venera/jcomic.js",
+    "key": "jcomic",
+    "version": "1.0.0"
+  },
+  {
+    "name": "禁漫天堂",
+    "fileName": "venera/jm.js",
+    "key": "jm",
+    "version": "1.4.0"
+  },
+  {
+    "name": "来漫画（分流）",
+    "fileName": "venera/laimanhua_split.js",
+    "key": "laimanhua_split",
+    "version": "1.2.1"
+  },
+  {
+    "name": "栗子漫画",
+    "fileName": "venera/lizimh.js",
+    "key": "lizimh",
+    "version": "1.2.5"
+  },
+  {
+    "name": "MangaDex",
+    "fileName": "venera/manga_dex.js",
+    "key": "manga_dex",
+    "version": "1.2.0"
+  },
+  {
+    "name": "漫画人",
+    "fileName": "venera/manhuaren.js",
+    "key": "manhuaren",
+    "version": "1.0.1"
+  },
+  {
+    "name": "漫画社",
+    "fileName": "venera/manhuashe.js",
+    "key": "manhuashe",
+    "version": "1.0.2"
+  },
+  {
+    "name": "香蕉漫画",
+    "fileName": "venera/manhuauo_banana_v2.js",
+    "key": "manhuauo_banana_v2",
+    "version": "1.0.3"
+  },
+  {
+    "name": "漫画屋",
+    "fileName": "venera/manhuawu.js",
+    "key": "manhuawu",
+    "version": "1.0.1"
+  },
+  {
+    "name": "漫蛙吧",
+    "fileName": "venera/manwaba.js",
+    "key": "manwaba",
+    "version": "1.1.3"
+  },
+  {
+    "name": "漫画160",
+    "fileName": "venera/mh160.js",
+    "key": "mh160",
+    "version": "1.0.0"
+  },
+  {
+    "name": "18漫画",
+    "fileName": "venera/mh18.js",
+    "key": "mh18",
+    "version": "1.0.0"
+  },
+  {
+    "name": "4399漫画网",
+    "fileName": "venera/mh4399.js",
+    "key": "mh4399",
+    "version": "1.0.3"
+  },
+  {
+    "name": "MOJOIN",
+    "fileName": "venera/mojoin_v2.js",
+    "key": "mojoin_v2",
+    "version": "1.0.7"
+  },
+  {
+    "name": "MYCOMIC",
+    "fileName": "venera/mycomic.js",
+    "key": "mycomic",
+    "version": "1.1.0"
+  },
+  {
+    "name": "nhentai",
+    "fileName": "venera/nhentai.js",
+    "key": "nhentai",
+    "version": "1.1.0"
+  },
+  {
+    "name": "NoyManga",
+    "fileName": "venera/noymanga.js",
+    "key": "noymanga",
+    "version": "1.1.5"
+  },
+  {
+    "name": "Picacg",
+    "fileName": "venera/picacg.js",
+    "key": "picacg",
+    "version": "1.0.6"
+  },
+  {
+    "name": "腾讯动漫（正版）",
+    "fileName": "venera/qq_comic_official_v1.js",
+    "key": "qq_comic_official_v1",
+    "version": "1.0.3"
+  },
+  {
+    "name": "Rawkuma",
+    "fileName": "venera/rawkuma.js",
+    "key": "rawkuma",
+    "version": "1.1.0"
+  },
+  {
+    "name": "熱辣漫畫",
+    "fileName": "venera/relamanhua.js",
+    "key": "relamanhua",
+    "version": "1.0.0"
+  },
+  {
+    "name": "如漫画",
+    "fileName": "venera/rumanhua_fixed_v15.js",
+    "key": "rumanhua_fixed_v15",
+    "version": "1.2.8"
+  },
+  {
+    "name": "SF漫画",
+    "fileName": "venera/sfacg_manhua.js",
+    "key": "sfacg_manhua",
+    "version": "1.0.0"
+  },
+  {
+    "name": "六漫画",
+    "fileName": "venera/sixmh.js",
+    "key": "sixmh",
+    "version": "1.0.1"
+  },
+  {
+    "name": "LINE WEBTOON",
+    "fileName": "venera/webtoons_zh_hant.js",
+    "key": "webtoons_zh_hant",
+    "version": "1.0.0"
+  },
+  {
+    "name": "W漫画",
+    "fileName": "venera/wmanhua.js",
+    "key": "wmanhua",
+    "version": "1.0.3"
+  },
+  {
+    "name": "紳士漫畫",
+    "fileName": "venera/wnacg.js",
+    "key": "wnacg",
+    "version": "1.0.6"
+  },
+  {
+    "name": "优酷漫画 (修复版)",
+    "fileName": "venera/ykmh.js",
+    "key": "ykmh",
+    "version": "1.0.7"
+  },
+  {
+    "name": "再漫画",
+    "fileName": "venera/zaimanhua.js",
+    "key": "zaimanhua",
+    "version": "1.0.2"
+  },
+  {
+    "name": "沐沐漫画",
+    "fileName": "venera/mumucomic.js",
+    "key": "mumucomic",
+    "version": "1.0.3"
+  },
+  {
+    "name": "漫蛙",
+    "fileName": "venera/manwa.js",
+    "key": "manwa",
+    "version": "2.0.0"
+  }
+]
