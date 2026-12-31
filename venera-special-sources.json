@@ -67,6 +67,6 @@
     {"key":"ykmh","name":"优酷漫画 (修复版)","version":"1.0.7","type":"venera","sourceSet":"zhi-venera-sources","url":"https://cdn.jsdelivr.net/gh/ZhiLin-Sam/venera-sources@main/sources/mirror/venera_comic_source/youku.js","tags":["耽美","恐怖"],"evidence":["耽美","恐怖","神鬼","灵异","惊悚","猎奇","卖肉"]},
     {"key":"zaimanhua","name":"再漫画","version":"1.0.2","type":"venera","sourceSet":"zhi-venera-sources","url":"https://cdn.jsdelivr.net/gh/ZhiLin-Sam/venera-sources@main/sources/mirror/venera-configs/zaimanhua.js","tags":["恐怖"],"evidence":["神鬼","惊悚"]},
     {"key":"mumucomic","name":"沐沐漫画","version":"1.0.3","type":"venera","sourceSet":"local-mumu","url":"/storage/emulated/0/Download/DSH-Go/mumu-venera-1.0.3.js","tags":["abo","恐怖"],"evidence":["ABO","恐怖","灵异","纯爱","彩虹","橘里橘气","百合"]},
-    {"key":"manwa","name":"漫蛙","version":"","type":"legado","sourceSet":"watchdl-sources","url":"https://cdn.jsdelivr.net/gh/udontknowho/watchdl-sources@main/manwa.json","tags":["r18","bl"],"evidence":["19r","BL"],"note":"用户原链接 .../漫蛙.json 返回 404；同仓库实际文件为 manwa.json（legado 书源，bookSourceType=2），非 Venera 源"}
+    {"key":"manwa","name":"漫蛙","version":"2.0.0","type":"venera","sourceSet":"watchdl-sources","url":"https://cdn.jsdelivr.net/gh/udontknowho/watchdl-sources@main/manwa.js","tags":["r18","bl"],"evidence":["19r","BL"],"note":"已由 Legado 书源 bookSource.json 转为 Venera 源 manwa.js；2026-12-31 实测搜索/分类/详情/章节图片 AES 解密通过"}
   ]
 }
